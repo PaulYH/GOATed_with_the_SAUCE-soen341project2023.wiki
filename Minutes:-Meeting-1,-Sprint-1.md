@@ -15,8 +15,11 @@ Mina Wahba
 No formal agenda was prepared beforehand, no minutes were in need to be reviewed, as this was the first meeting
 
 New buisness
-•	Introduction of the members 
+
+•	Introduction of the members
+
 •	Assignment of roles and responsibilities
+
 •	Discussion of the project requirements and possible technologies that could be used.
 
 ### Introduction of the members:
