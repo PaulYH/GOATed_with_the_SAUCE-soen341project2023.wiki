@@ -28,10 +28,15 @@ The following are the roles the team members expressed interest in.
 Format: Names, Student ID, Github username and assigned role.
 
 Louis Huynh, 4021274, Wandering-Fool: Database / back-end
+
 Tatiana Blogu, 40172342, tati-b: UI/UX and testing
+
 Paul Humennyj 40209588, PaulYH : Front end, submission review and user stories
+
 Nicolas Beaudin Pearson, 40096610. Patacorn: Project management (meeting organization and meeting minutes), Back-End and testing
+
 Alexis Bernier 40208693 Alexis07Bernier: Project management, Front-end and testing
+
 Mina Wahba, 40190793, Monat555: Back-end, QA  
 
 
