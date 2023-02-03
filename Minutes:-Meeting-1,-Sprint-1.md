@@ -43,14 +43,14 @@ Mina Wahba, 40190793, Monat555: Back-end, QA
 
 ### Description of the project requirements and choice of technologies to be used:
 
-An emphasis was placed on the importance of communication.
-GitHub repository had been created in advance of the meeting; the team members were added.
-Regarding the technologies that will be used, the team plans on using the Microsoft suite of products (C#, blazor, .NET and ASP.NET)
-For the database, SQL Server will be used.
-No members were familiar with regression testing software. Which software will be used has yet to be decided. All options suggested by the professor and TA will be considered.
-Following these decisions, planning for the next sprint started.
-Team members created story cards relevant to their assigned parts.
-Exhaustive design work will be completed during the next sprint.
+An emphasis was placed on the importance of communication. 
+GitHub repository had been created in advance of the meeting; the team members were added. 
+Regarding the technologies that will be used, the team plans on using the Microsoft suite of products (C#, blazor, .NET and ASP.NET) 
+For the database, SQL Server will be used. 
+No members were familiar with regression testing software. Which software will be used has yet to be decided. All options suggested by the professor and TA will be considered. 
+Following these decisions, planning for the next sprint started. 
+Team members created story cards relevant to their assigned parts. 
+Exhaustive design work will be completed during the next sprint. 
 
 ### Additions to the Agenda:
 None
