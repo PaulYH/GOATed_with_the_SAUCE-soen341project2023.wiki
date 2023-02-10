@@ -32,12 +32,14 @@ Start design with blazer ( for frontend)
 
 The IDE and technologies were discussed ( mainly VS vs VS code)
 
-###We first need to define user stories and milestones 
+We first need to define user stories and milestones 
 
 Requirements declare we have at least one feature as implemented. We decided that creating and managing student + employer accounts.
 The main admin account paradigm will have to be decided upon, as not many people have a good idea for the security/ visibility of the application
 
-There was a discussion on a main inherited type vs 3 different types for the users
+There was a discussion on a main inherited type vs 3 different types for the users.
+
+Decision: Different types of users will be individual entities.
 
 ### features
 
