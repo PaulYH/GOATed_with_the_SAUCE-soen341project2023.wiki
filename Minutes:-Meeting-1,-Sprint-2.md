@@ -1,12 +1,12 @@
 # SOEN 341 Project
 # Goated with the sauce, Sprint 2 meeting 1
-# Febuary 9th 2023
+# February 9th 2023
 
 The meeting was called to order at 9pm
 
 ### Members present
 
-Tatiana Blogu, Louis Huynh, Nicolas Beaudin Pearson, Alexis Bernier, Mina Wahba
+Tatiana Blogu, Louis Huynh, Nicolas Beaudin Pearson, Alexis Bernier, Mina Wahba, Paul Humennyj
 
 ### Members absent
 
@@ -61,7 +61,7 @@ The meeting was adjourned at 10 pm, February 9th 2023
 
 Minutes submitted by: Nicolas Beaudin Pearson
 
-Minutes approved by: 
+Minutes approved by: Alexis Bernier
 
 
 
