@@ -1,5 +1,5 @@
 # SOEN 341 Project
-# Goated with the sauce, Sprint 2 meeting 2
+# Goated with the sauce, Sprint 2 meeting 3
 # February 17th 2023
 
 The meeting was called to order at 7.45 pm
