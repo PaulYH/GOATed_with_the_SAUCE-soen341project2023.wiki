@@ -9,23 +9,24 @@ All members were present
 
 ***
 
-* Discuss the goals for sprint 3
-finish implementing the two final features
-Implement and start using the regression/type testing (travis)
+Goals for sprint 3 :
+1. finish implementing the two final features 
+2. Implement and start using the regression/type testing (travis) 
 
-Discussed:
-Issues with implementing travis (linking account, errors and syntax)
-Planning sprint 4
-The use of the discussions tab on github
+Discussed: 
+* Issues with implementing travis (linking account, errors and syntax) 
+* Planning sprint 4 
+* The use of the discussions tab on github 
 
-next steps: Meeting for front end
-Complete the back-end for features
-Work meeting planned for next week
+next steps: 
+* Meeting for front end
+* Complete the back-end for features
+* Work meeting planned for next week
 
 features that are needed:
-student application handling
-employer being able to flag jobs for interviews
-admin page that can show all data and give admin privileges (maybe)
+* student application handling
+* employer being able to flag jobs for interviews
+* admin page that can show all data and give admin privileges (maybe)
 
 ## Additions to the Agenda
 None
