@@ -13,7 +13,7 @@ Paul Humennyj, Tatiana Blogu, Louis Huynh and Mina Wahba
 
 ***
 
-The were a multiple goals for this meeting:
+The were multiple goals for this meeting:
 
 - Discuss final presentation  
 - Plan sprint 4
