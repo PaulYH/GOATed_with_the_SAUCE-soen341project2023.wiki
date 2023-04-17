@@ -1,6 +1,6 @@
 # SOEN 341 Project
 
-# Goated with the sauce, Sprint 4 meeting 1
+# Goated with the sauce, Sprint 4 meeting 3
 
 # April 13 2023
 
