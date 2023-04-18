@@ -31,4 +31,4 @@ We will have another meeting with all team members early next week. Also, testin
 The meeting was adjourned at 12 pm. 
 
 
-Minutes submitted by: Tatiana Blogu
+Minutes submitted by Tatiana Blogu
