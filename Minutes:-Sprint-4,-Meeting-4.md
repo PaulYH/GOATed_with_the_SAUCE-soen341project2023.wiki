@@ -21,4 +21,6 @@ None
 
 # Adjournment
 
-The meeting was adjourned at 1:30 pm
+The meeting was adjourned at 1:30 pm.
+
+Minutes submitted by: Tatiana Blogu.
