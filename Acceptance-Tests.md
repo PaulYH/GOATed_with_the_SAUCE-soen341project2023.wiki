@@ -18,13 +18,16 @@ _Login Into Admin Account_
 ### Expected Result
 You should be able to log in as an admin.
 
-### Actual Result
-...
+### Actual result
+Everything worked as expected. I was able to log in as an admin by using admin credentials. 
 
 ### Status
-- Pass
-- Fail
+- _Login Into Admin Account_- pass
 
+### Additional Comments
+The admin login credentials are:
+- Username: admin@localhost
+- Password: admin
 
 ## UAT-02 (Job Applications)
 
@@ -45,12 +48,11 @@ _Checking the Job Application_
 ### Expected Result
 You should be able to log in as employer and see the list of applications along with short description of each application.
 
-### Actual Result
-...
+### Actual result
+Everything worked as expected. I was able to log in as employer, access the job application, and view the applicant's information. 
 
 ### Status
-- Pass
-- Fail
+- _Checking the Job Application_ - pass
 
 
 ## UAT-03 (User Profile and Resume)
@@ -105,15 +107,16 @@ _PDF File size too big_
 ### Expected Result
 You have created an account as a student. You have uploaded your resume and checked if it already exists. Also, you can see if your PDF size is too big. 
 
-### Actual Result
-...
+### Actual result
+Everything worked as expected.  I was able to create an account (as a student or an employer). I was able to determine whether the account already exists, proving that the email is already in the database. I was able to upload the PDF file of my Resume. I was able to see of the PDF is too large. 
+
 
 ### Status
 - _Account Creation_ - pass
 - _Account already exist_ - pass
 - _Resume_ - pass
 - _Resume already exists_ - pass
-- _PDF File size too big_
+- _PDF File size too big_ - pass
 
 
 ## UAT-04 (Job Posts)
@@ -135,11 +138,10 @@ _Post New Job Offer_
 You should be able to log in as employer and post a job offer without any issue. 
 
 ### Actual Result
-...
+Everything worked as expected. I was able to log in as an employer. Then, I was able to post a "New Job Offer" and I saw it on job board.
 
 ### Status
-- Pass
-- Fail
+- _Post New Job Offer_ - pass
 
 
 ## UAT-06 (Search Bar)
@@ -160,12 +162,10 @@ _Search by using the search bar_
 As a student, you should be able to search in "Job Posting" page the position you are interested in by using the search bar. 
 
 ### Actual Result
-...
+Everything worked as expected. I was able to log in as student. Then, on the "Job Posting" page, I was able to search for jobs by entering the title of the position in the search bar.
 
 ### Status
-- Pass
-- Fail
-
+- _Search by using the search bar_ - pass
 
 ## UAT-07 (Extended Email Notification)
 
@@ -192,8 +192,7 @@ _Send the email notification_
 As an employer, I am able to send the custom email to the applicant if he or she is selected by using the text box while accepting or rejecting his or her application. 
 
 ### Actual Result
-...
+Everything worked as expected. I was able to log in as an employer, then open applications page. I was able to click on the application I'm interested in and I saw more details about the applicant. Finally, I was then able to send a personalized email while approving/rejecting the candidate. 
 
 ### Status
-- Pass
-- Fail
+- _Send the email notification_ - pass
