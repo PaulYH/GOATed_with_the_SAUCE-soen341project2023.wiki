@@ -25,4 +25,4 @@ none
 
 The meeting was adjourned at 1:00 pm.
 
-Minutes submitted by: Tatiana Blogu.
+Minutes submitted by Tatiana Blogu.
