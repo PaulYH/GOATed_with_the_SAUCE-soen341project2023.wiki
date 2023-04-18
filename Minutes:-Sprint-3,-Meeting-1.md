@@ -36,4 +36,4 @@ None
 Meeting adjourned: march 9th, 9:45 pm 
 
 Minutes submitted by: Nicolas Beaudin Pearson 
-Minutes approved by: 
+Minutes approved by: Tatiana Blogu
